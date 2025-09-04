@@ -56,7 +56,7 @@ cd egs/whisper
 
 ```bash
 cd egs/whisper
-./scripts/run.sh test/test.wav
+./scripts/run.sh test/test.flac
 ```
 
 ### Python 실행
